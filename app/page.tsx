@@ -38,13 +38,21 @@ export default function HomePage() {
                 >
                   Посмотреть объекты
                 </Button> */}
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white bg-transparent transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
-                >
-                  Free consultation
-                </Button>
+<Button
+  asChild
+  size="lg"
+  variant="outline"
+  className="border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white bg-transparent transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
+>
+  <Link
+    href="https://wa.me/971559873460"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Free consultation
+  </Link>
+</Button>
+
               </div>
               <div className="flex items-center space-x-8 pt-4">
                 <div className="text-center transform hover:scale-110 transition-all duration-300">
@@ -69,7 +77,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <Image
-                src="/welcome.jpg"
+                src="/2.jpg"
                 alt="Роскошная недвижимость в Дубае"
                 width={500}
                 height={600}
@@ -148,7 +156,7 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <Image
-                src="/last3.jpg"
+                src="/3.jpg"
                 alt="Профессиональный риелтор"
                 width={600}
                 height={500}

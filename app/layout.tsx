@@ -39,9 +39,9 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.dev',
+  title: 'SellWithAssel',
+  description: 'Luxury Real Estate in Dubai',
+  generator: 'SellWithAssel',
 }
 
 export default function RootLayout({

@@ -10,35 +10,38 @@ export default function Footer() {
           {/* Лого + реквизиты */}
           <div className="lg:col-span-2 space-y-6 sm:space-y-8">
             <div className="flex items-center space-x-2">
-              <img
+              {/* <img
                 src="/path-to-logo.png"
                 alt="Логотип Dubai Elite"
                 className="h-8 w-8 sm:h-10 sm:w-10 rounded-full object-cover border border-amber-300 shadow-sm"
-              />
+              /> */}
               <span className="text-lg sm:text-xl font-light text-white tracking-wide">
-                Dubai Elite
+                Assel Idenova
               </span>
             </div>
 
             <div className="space-y-4 sm:space-y-6">
               <div className="space-y-2">
-                <p className="font-light text-white">Company: Dubai Elite Real Estate</p>
-                <p className="text-xs sm:text-sm font-light">License: RERA №123456</p>
-                <p className="text-xs sm:text-sm font-light">Bank: Emirates NBD</p>
-                <p className="text-xs sm:text-sm font-light">IBAN: AE123456789012345678901</p>
+                <p className="text-xs sm:text-sm font-light">Realtor: Assel Idenova</p>
+              </div>
+              <div className="space-y-2">
+                <p className="text-xs sm:text-sm font-light">IIN: 970907400058</p>
               </div>
 
-              <div className="flex items-start space-x-2">
-                <MapPin className="h-4 w-4 text-amber-400 mt-1 flex-shrink-0" />
-                <span className="text-xs sm:text-sm font-light">
-                  ОАЭ, Дубай, Dubai Marina, Marina Plaza, офис 1504
-                </span>
-              </div>
+<div className="flex items-start space-x-2">
+  <MapPin className="h-4 w-4 text-amber-400 mt-1 flex-shrink-0" />
+  <div className="flex flex-col">
+    <span className="text-xs sm:text-sm font-light">
+      Opus tower, Suite 1505A, Al A'amal St, Business Bay, Dubai, UAEDubai, Dubai 000000United Arab Emirates
+    </span>
+  </div>
+</div>
+
 
               <div className="flex items-center space-x-2">
                 <Mail className="h-4 w-4 text-amber-400" />
-                <Link href="mailto:info@dubaielite.com" className="text-xs sm:text-sm font-light hover:text-amber-300 transition">
-                  info@dubaielite.com
+                <Link href="mailto:assel.idenova@gmail.com" className="text-xs sm:text-sm font-light hover:text-amber-300 transition">
+                  assel.idenova@gmail.com
                 </Link>
               </div>
             </div>
@@ -46,7 +49,7 @@ export default function Footer() {
 
           {/* Навигация */}
           <div className="space-y-4 sm:space-y-6">
-            <h4 className="font-light text-white text-base sm:text-lg">Навигация</h4>
+            <h4 className="font-light text-white text-base sm:text-lg">Navigation</h4>
             <ul className="space-y-2 sm:space-y-3 text-sm">
               <li>
                 <Link href="#about" className="font-light hover:text-amber-300 transition">
@@ -72,17 +75,17 @@ export default function Footer() {
             <div className="space-y-3 sm:space-y-4 text-sm">
               <div className="flex items-center space-x-2">
                 <Phone className="h-4 w-4 text-amber-400" />
-                <Link href="tel:+971501234567" className="font-light hover:text-amber-300 transition">
-                  +971 50 123 4567
+                <Link href="tel:+971559873460" className="font-light hover:text-amber-300 transition"> 
+                  +971 55 987 34 60
                 </Link>
               </div>
-              <div className="flex items-center space-x-2">
+              {/* <div className="flex items-center space-x-2">
                 <Clock className="h-4 w-4 text-amber-400" />
                 <p className="font-light">Mon-Fri: 9:00 AM - 6:00 PM</p>
-              </div>
+              </div> */}
               <div className="flex space-x-4 pt-2">
   <Link 
-    href="https://wa.me/971501234567" 
+    href="https://wa.me/971559873460" 
     target="_blank" 
     rel="noopener noreferrer"
     className="flex items-center space-x-1 hover:text-amber-300 transition"
@@ -94,7 +97,7 @@ export default function Footer() {
     <span>WhatsApp</span>
   </Link>
   <Link 
-    href="https://instagram.com/dubaielite" 
+    href="https://www.instagram.com/sellwithassel/?hl=ru" 
     target="_blank" 
     rel="noopener noreferrer"
     className="flex items-center space-x-1 hover:text-amber-300 transition"
@@ -111,7 +114,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-12 sm:mt-16 pt-8 sm:pt-10">
-          <p className="text-xs font-light text-gray-400">© {new Date().getFullYear()} Dubai Elite. All rights reserved.</p>
+          <p className="text-xs font-light text-gray-400">© {new Date().getFullYear()} Assel Idenova. All rights reserved.</p>
         </div>
       </div>
     </footer>

@@ -17,9 +17,9 @@ export default function PrivacyPage() {
             <div className="prose prose-lg max-w-none space-y-8">
               <section className="space-y-4">
                 <p>
-                  The Company: IP JASMIN (hereinafter — “Operator”) respects the User's right
- to privacy and endeavors to protect personal data,
- which are processed in the provision of its services.
+                  The realtor: Assel Idenova (IIN: 970907400058) (hereinafter — “Operator”) respects the User's right
+                  to privacy and endeavors to protect personal data,
+                  which are processed in the provision of its services.
                 </p>
               </section>
 
@@ -66,8 +66,8 @@ export default function PrivacyPage() {
                   services, special offers, and various events. The User can always
                   refuse to receive informational messages by sending a letter to the Operator at the email address
                   &nbsp;
-                  <a href="mailto:royalflowers.oskemen@gmail.com" className="text-rose-500 underline">
-                    royalflowers.oskemen@gmail.com
+                  <a href="mailto:assel.idenova@gmail.com" className="text-rose-500 underline">
+                    assel.idenova@gmail.com
                   </a>{' '}
                   with the subject
                   &nbsp;«Refusal of notifications about new products and services and special offers».
